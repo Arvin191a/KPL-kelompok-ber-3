@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TES DLU\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E6A7A8-5AC6-432E-BCC7-9B5E141620D2}|TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG.csproj|d:\\tes dlu\\tubes_kpl_kelompok 1 bertiga doang\\tubes_kpl_kelompok 1 bertiga doang\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3E6A7A8-5AC6-432E-BCC7-9B5E141620D2}|TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG.csproj|solutionrelative:tubes_kpl_kelompok 1 bertiga doang\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3E6A7A8-5AC6-432E-BCC7-9B5E141620D2}|TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG.csproj|d:\\tes dlu\\tubes_kpl_kelompok 1 bertiga doang\\tubes_kpl_kelompok 1 bertiga doang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F3E6A7A8-5AC6-432E-BCC7-9B5E141620D2}|TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG.csproj|solutionrelative:tubes_kpl_kelompok 1 bertiga doang\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\TES DLU\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.Designer.cs",
+              "ToolTip": "D:\\TES DLU\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.Designer.cs",
+              "RelativeToolTip": "TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:53:19.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\TES DLU\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.cs",
+              "RelativeDocumentMoniker": "TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.cs",
+              "ToolTip": "D:\\TES DLU\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.cs [Design]",
+              "RelativeToolTip": "TUBES_KPL_KELOMPOK 1 BERTIGA DOANG\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:52:59.763Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
